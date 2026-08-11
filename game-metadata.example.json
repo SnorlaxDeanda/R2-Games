@@ -1,0 +1,17 @@
+{
+  "games": {
+    "Portal.iso": {
+      "title": "Portal",
+      "developer": "Valve",
+      "description": "A first-person puzzle game set in the Aperture Science Enrichment Center.",
+      "posterUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/400/header.jpg",
+      "steamAppId": 400
+    },
+    "Indie/Hades.zip": {
+      "title": "Hades",
+      "developer": "Supergiant Games",
+      "description": "Defy the god of the dead as you hack and slash out of the Underworld.",
+      "posterKey": "_game-posters/Hades.jpg"
+    }
+  }
+}
