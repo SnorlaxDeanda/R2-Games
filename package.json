@@ -1,0 +1,40 @@
+{
+  "name": "r2-games",
+  "version": "1.0.0",
+  "description": "Cloudflare R2 game explorer that auto-generates posters and short descriptions.",
+  "private": true,
+  "type": "module",
+  "main": "src/worker.ts",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "node --experimental-strip-types --test --test-reporter=spec test/*.test.ts",
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/SnorlaxDeanda/R2-Games.git"
+  },
+  "keywords": [
+    "cloudflare",
+    "r2",
+    "file-explorer",
+    "games"
+  ],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/SnorlaxDeanda/R2-Games/issues"
+  },
+  "homepage": "https://github.com/SnorlaxDeanda/R2-Games#readme",
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.20260516.1",
+    "@types/node": "^26.2.0",
+    "typescript": "^6.0.3",
+    "wrangler": "^4.93.0"
+  },
+  "overrides": {
+    "ws": "8.20.1",
+    "esbuild": "0.28.1"
+  }
+}
